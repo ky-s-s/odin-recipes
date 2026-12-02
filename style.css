@@ -1,0 +1,22 @@
+
+
+body{
+    background-color: #32323b;
+}
+p{
+    align-content: center;
+}
+
+a, a:hover{
+    text-decoration: none; 
+    color: cadetblue;  
+}
+a:hover{
+    text-decoration: underline;
+    color: aqua;
+    font-size: 1.2em;
+    
+}
+ul{
+    list-style: none;
+}
